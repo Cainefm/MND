@@ -3,3 +3,5 @@
 .RData
 .Ruserdata
 bash.exe.stackdump
+
+/data/sample_data.rda
